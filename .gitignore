@@ -1,82 +1,44 @@
-# Dependencies
-node_modules/
-.pnpm-store/
-
-# Build outputs
-dist/
 build/
-.next/
+build-*/
 out/
-*.tsbuildinfo
+tmp/
+models/
+models-mnt
 
-# Environment files
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# IDE
+compile_commands.json
+CMakeSettings.json
+.vs/
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
+.clangd
 
-# OS
+.venv/
+ggml_env/
+.exrc
+.cache
 .DS_Store
-Thumbs.db
+.stablelm
+.gpt-2
 
-# Logs
-*.log
-npm-debug.log*
-pnpm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+src/arm_neon.h
+tests/arm_neon.h
 
-# Testing
-coverage/
-.nyc_output/
+zig-out/
+zig-cache/
 
-# Turbo
-.turbo/
+*.o
+*.d
+*.dot
 
-# Cache
-.cache/
-.eslintcache
-.stylelintcache
+*.sw?
 
-# TypeScript
-*.tsbuildinfo
+__pycache__/
 
-# Package manager
-pnpm-lock.yaml (commit this file)
+# Model files
+ggml-model-f16.bin
+*.bat
 
-# Docker
-.docker/
+# AGENTS
 
-# Terraform
-*.tfstate
-*.tfstate.*
-.tfvars
-
-# Secrets (never commit)
-*.pem
-*.key
-*.crt
-secrets/
-credentials/
-
-# Large files (use Git LFS or external storage)
-*.gguf
-*.bin
-*.safetensors
-*.onnx
-*.pt
-*.pth
-models/
-
-# Temporary
-tmp/
-temp/
-*.tmp
+AGENTS.local.md
+.pi/SYSTEM.md
